@@ -1,1 +1,1 @@
-# Faceting | Searching | Limiting | Browsing
+### Faceting | Searching | Limiting | Browsing

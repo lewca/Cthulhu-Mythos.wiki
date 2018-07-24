@@ -29,3 +29,5 @@ This could become a "Documentation" page -- a place where we place thoughts on t
 ![The Ballad of Black Tom](https://images-na.ssl-images-amazon.com/images/I/518QfzeTziL._SY291_BO1,204,203,200_QL40_.jpg)
 
 ![The Call of the Cthulhu: Collector's Edition DVD](https://images-na.ssl-images-amazon.com/images/I/51EyIRBANAL.jpg)
+
+![Call of Cthulhu Roleplaying Game](https://images-na.ssl-images-amazon.com/images/I/51Tr-%2Bwg8cL._SX385_BO1,204,203,200_.jpg)

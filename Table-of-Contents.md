@@ -12,8 +12,16 @@ This could become a "Documentation" page -- a place where we place thoughts on t
 
 ![H.P. Lovecraft Radio Hour, v.1](https://images-na.ssl-images-amazon.com/images/I/61qBgfopcGL.jpg)
 
+![Arkham Horror board game](https://images-na.ssl-images-amazon.com/images/I/819uSUh4XUL._SL1061_.jpg)
+
 ![The Case of Charles Dexter Ward](https://images-na.ssl-images-amazon.com/images/I/51QA8%2BhCEtL._SX453_BO1,204,203,200_.jpg)
 
 ![The Call of the Cthulhu and Other Weird Stories](https://images-na.ssl-images-amazon.com/images/I/51SGaY8AZqL._SY291_BO1,204,203,200_QL40_.jpg)
 
 ![The Whisperer in Darkness](https://images-na.ssl-images-amazon.com/images/I/51ZEWyXcudL._SY300_QL70_.jpg)
+
+![Call of the Cthulhu: Dark Corners of the Earth](https://images-na.ssl-images-amazon.com/images/I/515R3376J3L.jpg)
+
+![She Who Walks in Shadows](https://images-na.ssl-images-amazon.com/images/I/41B3qH8vFUL._SX331_BO1,204,203,200_.jpg)
+
+![The Thing that Should Not Be by Metallica](https://images-na.ssl-images-amazon.com/images/I/513OAf2edPL._SS500.jpg)

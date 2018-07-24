@@ -1,1 +1,1 @@
-Welcome to the Cthulhu-Mythos wiki!
+Welcome to the Cthulhu-Mythos wiki! This collection is based on the works of turn-of-the-century writer, H. P. Lovecraft, as well as the Cthulhu Mythos, considered to be the fictional universe created by him. It also includes ephemera related to Lovecraft and the Cthulhu Mythos, including some of his own writing and sketches and as broad a sampling as possible of the varied forms of media inspired by them. 

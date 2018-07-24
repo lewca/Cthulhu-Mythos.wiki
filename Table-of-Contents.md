@@ -1,1 +1,1 @@
-Will contain navigation info for the Cthulhu-Mythos wiki!
+The world is fleeting. The abyss swallows all. There is nothing beyond the abyss.

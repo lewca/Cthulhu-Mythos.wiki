@@ -25,3 +25,5 @@ This could become a "Documentation" page -- a place where we place thoughts on t
 ![She Who Walks in Shadows](https://images-na.ssl-images-amazon.com/images/I/41B3qH8vFUL._SX331_BO1,204,203,200_.jpg)
 
 ![The Thing that Should Not Be by Metallica](https://images-na.ssl-images-amazon.com/images/I/513OAf2edPL._SS500.jpg)
+
+![The Ballad of Black Tom](https://images-na.ssl-images-amazon.com/images/I/518QfzeTziL._SY291_BO1,204,203,200_QL40_.jpg)

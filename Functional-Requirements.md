@@ -1,6 +1,6 @@
 ### Faceting | Searching | Limiting | Browsing
 
-In order to effectively search the Cthulhu Mythos collection users will need... a computer, internet connection...
+To enable users to effectively search the Cthulhu Mythos collection for their wide-ranging purposes, the collection's metadata includes 
 
-Searches can be limited with Boolean Indicators(?) [e.g. "Cthulhu" AND "Metallica"]
+User can also search by 
           

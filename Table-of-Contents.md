@@ -1,4 +1,5 @@
 1. [_The Call of Cthulhu and Other Weird Stories_](https://github.com/lewca/Cthulhu-Mythos/blob/master/CallofCthulhuandOtherWeirdStories3DC.xml)- “The Call of Cthulhu” is a short story by H.P. Lovecraft, originally published in the magazine Weird Tales in 1928. The collection of his works that we're written metadata for refers to the 1999 Penguin Classics Edition. 
+2. [The Case of Charles Dexter Ward](https://github.com/lewca/Cthulhu-Mythos/blob/master/TheCaseofCharlesDexterWard3DC.xml) - An unabridged audiobook version of a short horror novel written by H.P. Lovecraft in 1927 but published in 1941, after his death.
 
 ![Funko POP Cthulhu Action Figure](https://images-na.ssl-images-amazon.com/images/I/51%2BqxdrkatL.jpg)
 

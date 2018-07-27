@@ -12,6 +12,8 @@
 8. [_Arkham Horror_](https://github.com/lewca/Cthulhu-Mythos/blob/master/ArkhamHorror3DC.xml) - A board game originally published in 1987 by Chaosium, revised and reprinted by Fantasy Flight Games in 2005.
 9. [_Call of Cthulhu: Dark Corners of the Earth_](https://github.com/lewca/Cthulhu-Mythos/blob/master/CallofCthulhuDarkCorners3DC.xml) - A survival horror game developed by Headfirst Productions and published by Bethesda Softworks, released for Xbox in 2005 and PC in 2006. 
 10. [_She Walks in Shadows_](https://github.com/lewca/Cthulhu-Mythos/blob/master/SheWalksinShadows3DC.xml) - a 2015 anthology of Lovecraftian short stories by all female authors. 
+11. [_The Thing that Should Not Be_](https://github.com/lewca/Cthulhu-Mythos/blob/master/TheThingThatShouldNotBe3DC.xml) - A song on Metallica's 1986 album, Master of Puppets, that is influenced by and directly references short-stories by Lovecraft.
+12. [_The Ballad Of Black Tom_](https://github.com/lewca/Cthulhu-Mythos/blob/master/BalladofTomBlackDC.xml) - A 2016 novella by Victor LaValle, retelling the 1925 Lovecraft story _The Horror at Red Hook_ from the perspective of a black investigator.
 
 ![Funko POP Cthulhu Action Figure](https://images-na.ssl-images-amazon.com/images/I/51%2BqxdrkatL.jpg)
 

@@ -5,7 +5,7 @@
 4. [_A Sketch of the Cthulhu_](https://github.com/lewca/Cthulhu-Mythos/blob/master/CthulhuSketch3.1.xml) - A pencil sketch drawn on paper by H.P. Lovecraft on 1934-05-11.
 5. [_The Shunted House_](https://github.com/lewca/Cthulhu-Mythos/blob/master/TheShuntedHouse3.1.xml) - An original illustration by Virgil Finlay, accompanying the publication in ‘Weird Tales’, 1937-10, vol.30, no.4.
 
-**Original Works Inspired by Lovecraft **
+**Original Works Inspired by Lovecraft**
 6. [The Whisper in Darkness](https://github.com/lewca/Cthulhu-Mythos/blob/master/WhisperIntheDarkness3DC.xml) - A 2011 independent film directed by Sean Branney, based on a Lovecraft short story of the same name.
 
 ![Funko POP Cthulhu Action Figure](https://images-na.ssl-images-amazon.com/images/I/51%2BqxdrkatL.jpg)

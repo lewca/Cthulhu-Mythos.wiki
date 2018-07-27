@@ -6,7 +6,9 @@
 5. [_The Shunted House_](https://github.com/lewca/Cthulhu-Mythos/blob/master/TheShuntedHouse3.1.xml) - An original illustration by Virgil Finlay, accompanying the publication in ‘Weird Tales’, 1937-10, vol.30, no.4.
 
 **Original Works Inspired by Lovecraft**
+
 6. [The Whisper in Darkness](https://github.com/lewca/Cthulhu-Mythos/blob/master/WhisperIntheDarkness3DC.xml) - A 2011 independent film directed by Sean Branney, based on a Lovecraft short story of the same name.
+7. [Call of Cthulhu Roleplaying Game](https://github.com/lewca/Cthulhu-Mythos/blob/master/CallofCthulhuRolePlaying3DC.xml) -  A tabletop roleplaying game first published by Chaosium in 1981, currently on its seventh edition. 
 
 ![Funko POP Cthulhu Action Figure](https://images-na.ssl-images-amazon.com/images/I/51%2BqxdrkatL.jpg)
 

@@ -4,7 +4,7 @@ Our schema employed Metadata Object Description Schema (MODS) and a local Cthulh
 
 Dates are ascribed ISO8601 and are rendered as such: YYYY/MM/DD.
 
-We created a local vocabulary that consists of two terms: oldOnes and cursedObjects, which allow users to search the Cthulhu Mythos collection with Lovecraftian vocabulary.
+We created a local vocabulary that consists of three terms: oldOnes and cursedObjects, and Cthulhu Mythos, which allow users to ability search the Cthulhu Mythos collection with Lovecraftian vocabulary. These were used as search terms, just as LC Subject Headings are used.
 
 
 

@@ -1,16 +1,16 @@
 **Lovecraft's Stories and Drawings and their Direct Adaptations**
 1. [_The Call of Cthulhu and Other Weird Stories_](https://github.com/lewca/Cthulhu-Mythos/blob/master/CallofCthulhuandOtherWeirdStories3DC.xml)- “The Call of Cthulhu” is a short story by H.P. Lovecraft, originally published in the magazine Weird Tales in 1928. The collection of his works that we're written metadata for refers to the 1999 Penguin Classics Edition. 
 2. [_The Case of Charles Dexter Ward_](https://github.com/lewca/Cthulhu-Mythos/blob/master/TheCaseofCharlesDexterWard3DC.xml) - An unabridged audiobook version of a short horror novel written by H.P. Lovecraft in 1927 but published in 1941, after his death.
-3. [_H.P. Lovecraft Radio Hour (Volume 1)_](https://github.com/lewca/Cthulhu-Mythos/blob/master/LovecraftRadioHour3DC.xml) - An audio CD by Changing Elevations, including recordings of three H.P. Lovecraft short stories.
-4. [_A Sketch of the Cthulhu_](https://github.com/lewca/Cthulhu-Mythos/blob/master/CthulhuSketch3.1.xml) - A pencil sketch drawn on paper by H.P. Lovecraft on 1934-05-11.
-5. [_The Shunted House_](https://github.com/lewca/Cthulhu-Mythos/blob/master/TheShuntedHouse3.1.xml) - An original illustration by Virgil Finlay, accompanying the publication in ‘Weird Tales’, 1937-10, vol.30, no.4.
+3. [_H.P. Lovecraft Radio Hour (Volume 1)_](https://github.com/lewca/Cthulhu-Mythos/blob/master/LovecraftRadioHour3DC.xml) - An audio CD by Changing Elevations, including recordings of three H.P. Lovecraft short stories. [(PICTURE)](https://images-na.ssl-images-amazon.com/images/I/61qBgfopcGL.jpg)
+4. [_A Sketch of the Cthulhu_](https://github.com/lewca/Cthulhu-Mythos/blob/master/CthulhuSketch3.1.xml) - A pencil sketch drawn on paper by H.P. Lovecraft on 1934-05-11. [(PICTURE)](https://upload.wikimedia.org/wikipedia/commons/8/8d/Cthulhu_sketch_by_Lovecraft.jpg)
+5. [_The Shunted House_](https://github.com/lewca/Cthulhu-Mythos/blob/master/TheShuntedHouse3.1.xml) - An original illustration by Virgil Finlay, accompanying the publication in ‘Weird Tales’, 1937-10, vol.30, no.4. [(PICTURE)](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/WeirdTalesv30n4pg419_Shunned_House.png/620px-WeirdTalesv30n4pg419_Shunned_House.png)
 6. [_The Call of the Cthulhu: Collector’s Edition DVD_](https://github.com/lewca/Cthulhu-Mythos/blob/master/CallofCthulhuDirectorsEdition3DC.xml) - A silent film based on the H.P. Lovecraft story _The Call of Cthulhu_. 
 
 **Original Works Inspired by Lovecraft**
 
 7. [_The Whisper in Darkness_](https://github.com/lewca/Cthulhu-Mythos/blob/master/WhisperIntheDarkness3DC.xml) - A 2011 independent film directed by Sean Branney, based on a Lovecraft short story of the same name.
 8. [_Call of Cthulhu Roleplaying Game_](https://github.com/lewca/Cthulhu-Mythos/blob/master/CallofCthulhuRolePlaying3DC.xml) -  A tabletop roleplaying game first published by Chaosium in 1981, currently on its seventh edition. 
-9. [_Arkham Horror_](https://github.com/lewca/Cthulhu-Mythos/blob/master/ArkhamHorror3DC.xml) - A board game originally published in 1987 by Chaosium, revised and reprinted by Fantasy Flight Games in 2005.
+9. [_Arkham Horror_](https://github.com/lewca/Cthulhu-Mythos/blob/master/ArkhamHorror3DC.xml) - A board game originally published in 1987 by Chaosium, revised and reprinted by Fantasy Flight Games in 2005. [(PICTURE)](https://images-na.ssl-images-amazon.com/images/I/819uSUh4XUL._SL1061_.jpg)
 10. [_Call of Cthulhu: Dark Corners of the Earth_](https://github.com/lewca/Cthulhu-Mythos/blob/master/CallofCthulhuDarkCorners3DC.xml) - A survival horror game developed by Headfirst Productions and published by Bethesda Softworks, released for Xbox in 2005 and PC in 2006. 
 11. [_She Who Walks in Shadows_](https://github.com/lewca/Cthulhu-Mythos/blob/master/SheWalksinShadows3DC.xml) - a 2015 anthology of Lovecraftian short stories by all female authors. 
 12. [_The Thing that Should Not Be_](https://github.com/lewca/Cthulhu-Mythos/blob/master/TheThingThatShouldNotBe3DC.xml) - A song on Metallica's 1986 album, Master of Puppets, that is influenced by and directly references short-stories by Lovecraft.
@@ -26,7 +26,6 @@
 ![Cthulhu's Coloring Book and Necronomicon of Sunny Day Goings On](https://images-na.ssl-images-amazon.com/images/I/61rXVZDvEQL._SX385_BO1,204,203,200_.jpg)
 
 ![Sketch of the Cthulhu drawn by H.P. Lovecraft](https://upload.wikimedia.org/wikipedia/commons/8/8d/Cthulhu_sketch_by_Lovecraft.jpg)
-
 
 ![The Shunned House, original illustration by Virgil Finlay](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/WeirdTalesv30n4pg419_Shunned_House.png/620px-WeirdTalesv30n4pg419_Shunned_House.png)
 

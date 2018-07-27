@@ -28,6 +28,7 @@
 ![Sketch of the Cthulhu drawn by H.P. Lovecraft](https://upload.wikimedia.org/wikipedia/commons/8/8d/Cthulhu_sketch_by_Lovecraft.jpg)
 
 ![The Shunned House, original illustration by Virgil Finlay](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/WeirdTalesv30n4pg419_Shunned_House.png/620px-WeirdTalesv30n4pg419_Shunned_House.png)
+
 The Shunned House, original illustration by Virgil Finlay
 
 ![H.P. Lovecraft Radio Hour, v.1](https://images-na.ssl-images-amazon.com/images/I/61qBgfopcGL.jpg)

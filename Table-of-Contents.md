@@ -1,4 +1,4 @@
-The world is fleeting. The abyss swallows all. There is nothing beyond the abyss.
+1. [_The Call of Cthulhu and Other Weird Stories_](https://github.com/lewca/Cthulhu-Mythos/blob/master/CallofCthulhuandOtherWeirdStories3DC.xml)- “The Call of Cthulhu” is a short story by H.P. Lovecraft, originally published in the magazine Weird Tales in 1928. The collection of his works that we're written metadata for refers to the 1999 Penguin Classics Edition. 
 
 ![Funko POP Cthulhu Action Figure](https://images-na.ssl-images-amazon.com/images/I/51%2BqxdrkatL.jpg)
 

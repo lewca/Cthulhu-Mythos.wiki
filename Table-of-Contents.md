@@ -7,8 +7,9 @@
 
 **Original Works Inspired by Lovecraft**
 
-6. [The Whisper in Darkness](https://github.com/lewca/Cthulhu-Mythos/blob/master/WhisperIntheDarkness3DC.xml) - A 2011 independent film directed by Sean Branney, based on a Lovecraft short story of the same name.
-7. [Call of Cthulhu Roleplaying Game](https://github.com/lewca/Cthulhu-Mythos/blob/master/CallofCthulhuRolePlaying3DC.xml) -  A tabletop roleplaying game first published by Chaosium in 1981, currently on its seventh edition. 
+6. [_The Whisper in Darkness_](https://github.com/lewca/Cthulhu-Mythos/blob/master/WhisperIntheDarkness3DC.xml) - A 2011 independent film directed by Sean Branney, based on a Lovecraft short story of the same name.
+7. [_Call of Cthulhu Roleplaying Game_](https://github.com/lewca/Cthulhu-Mythos/blob/master/CallofCthulhuRolePlaying3DC.xml) -  A tabletop roleplaying game first published by Chaosium in 1981, currently on its seventh edition. 
+8. [_Arkham Horror_](https://github.com/lewca/Cthulhu-Mythos/blob/master/ArkhamHorror3DC.xml) - A board game originally published in 1987 by Chaosium, revised and reprinted by Fantasy Flight Games in 2005.
 
 ![Funko POP Cthulhu Action Figure](https://images-na.ssl-images-amazon.com/images/I/51%2BqxdrkatL.jpg)
 

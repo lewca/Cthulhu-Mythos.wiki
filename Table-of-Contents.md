@@ -18,7 +18,7 @@
 
 **Memorabilia** 
 
-14. [_Cthulhu Action Figure_](https://github.com/lewca/Cthulhu-Mythos/blob/master/Doll3DC.xml) - A vinyl recreation of the Cthulhu, one of the mythological figures featured in Lovecraft's work. 
+14. [_Cthulhu Action Figure_](https://github.com/lewca/Cthulhu-Mythos/blob/master/Doll3DC.xml) - A vinyl recreation of the Cthulhu, one of the mythological figures featured in Lovecraft's work. [(PICTURE) ](https://images-na.ssl-images-amazon.com/images/I/51%2BqxdrkatL.jpg) 
 15. [_Cthulhu’s Coloring Book and Necronomicon of Sunny Day Doings_](https://github.com/lewca/Cthulhu-Mythos/blob/master/Cthulhu'sColoringBook3DC.xml) - A paperback activity book by Phil Velikan, published in 2015 by VIG Publishing. 
 
 ![Funko POP Cthulhu Action Figure](https://images-na.ssl-images-amazon.com/images/I/51%2BqxdrkatL.jpg)

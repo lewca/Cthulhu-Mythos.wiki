@@ -4,7 +4,7 @@
 3. [_H.P. Lovecraft Radio Hour (Volume 1)_](https://github.com/lewca/Cthulhu-Mythos/blob/master/LovecraftRadioHour3DC.xml) - An audio CD by Changing Elevations, including recordings of three H.P. Lovecraft short stories. [(PICTURE)](https://images-na.ssl-images-amazon.com/images/I/61qBgfopcGL.jpg)
 4. [_A Sketch of the Cthulhu_](https://github.com/lewca/Cthulhu-Mythos/blob/master/CthulhuSketch3.1.xml) - A pencil sketch drawn on paper by H.P. Lovecraft on 1934-05-11. [(PICTURE)](https://upload.wikimedia.org/wikipedia/commons/8/8d/Cthulhu_sketch_by_Lovecraft.jpg)
 5. [_The Shunned House_](https://github.com/lewca/Cthulhu-Mythos/blob/master/TheShuntedHouse3.1.xml) - An original illustration by Virgil Finlay, accompanying the publication in ‘Weird Tales’, 1937-10, vol.30, no.4. [(PICTURE)](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/WeirdTalesv30n4pg419_Shunned_House.png/620px-WeirdTalesv30n4pg419_Shunned_House.png)
-6. [_The Call of the Cthulhu: Collector’s Edition DVD_](https://github.com/lewca/Cthulhu-Mythos/blob/master/CallofCthulhuDirectorsEdition3DC.xml) - A silent film based on the H.P. Lovecraft story _The Call of Cthulhu_. 
+6. [_The Call of the Cthulhu: Collector’s Edition DVD_](https://github.com/lewca/Cthulhu-Mythos/blob/master/CallofCthulhuDirectorsEdition3DC.xml) - A silent film based on the H.P. Lovecraft story _The Call of Cthulhu_. [(PICTURE)](https://images-na.ssl-images-amazon.com/images/I/51EyIRBANAL.jpg)
 
 **Original Works Inspired by Lovecraft**
 

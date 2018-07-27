@@ -4,16 +4,17 @@
 3. [_H.P. Lovecraft Radio Hour (Volume 1)_](https://github.com/lewca/Cthulhu-Mythos/blob/master/LovecraftRadioHour3DC.xml) - An audio CD by Changing Elevations, including recordings of three H.P. Lovecraft short stories.
 4. [_A Sketch of the Cthulhu_](https://github.com/lewca/Cthulhu-Mythos/blob/master/CthulhuSketch3.1.xml) - A pencil sketch drawn on paper by H.P. Lovecraft on 1934-05-11.
 5. [_The Shunted House_](https://github.com/lewca/Cthulhu-Mythos/blob/master/TheShuntedHouse3.1.xml) - An original illustration by Virgil Finlay, accompanying the publication in ‘Weird Tales’, 1937-10, vol.30, no.4.
+6. [_The Call of the Cthulhu: Collector’s Edition DVD_](https://github.com/lewca/Cthulhu-Mythos/blob/master/CallofCthulhuDirectorsEdition3DC.xml) - A silent film based on the H.P. Lovecraft story _The Call of Cthulhu_. 
 
 **Original Works Inspired by Lovecraft**
 
-6. [_The Whisper in Darkness_](https://github.com/lewca/Cthulhu-Mythos/blob/master/WhisperIntheDarkness3DC.xml) - A 2011 independent film directed by Sean Branney, based on a Lovecraft short story of the same name.
-7. [_Call of Cthulhu Roleplaying Game_](https://github.com/lewca/Cthulhu-Mythos/blob/master/CallofCthulhuRolePlaying3DC.xml) -  A tabletop roleplaying game first published by Chaosium in 1981, currently on its seventh edition. 
-8. [_Arkham Horror_](https://github.com/lewca/Cthulhu-Mythos/blob/master/ArkhamHorror3DC.xml) - A board game originally published in 1987 by Chaosium, revised and reprinted by Fantasy Flight Games in 2005.
-9. [_Call of Cthulhu: Dark Corners of the Earth_](https://github.com/lewca/Cthulhu-Mythos/blob/master/CallofCthulhuDarkCorners3DC.xml) - A survival horror game developed by Headfirst Productions and published by Bethesda Softworks, released for Xbox in 2005 and PC in 2006. 
-10. [_She Walks in Shadows_](https://github.com/lewca/Cthulhu-Mythos/blob/master/SheWalksinShadows3DC.xml) - a 2015 anthology of Lovecraftian short stories by all female authors. 
-11. [_The Thing that Should Not Be_](https://github.com/lewca/Cthulhu-Mythos/blob/master/TheThingThatShouldNotBe3DC.xml) - A song on Metallica's 1986 album, Master of Puppets, that is influenced by and directly references short-stories by Lovecraft.
-12. [_The Ballad Of Black Tom_](https://github.com/lewca/Cthulhu-Mythos/blob/master/BalladofTomBlackDC.xml) - A 2016 novella by Victor LaValle, retelling the 1925 Lovecraft story _The Horror at Red Hook_ from the perspective of a black investigator.
+7. [_The Whisper in Darkness_](https://github.com/lewca/Cthulhu-Mythos/blob/master/WhisperIntheDarkness3DC.xml) - A 2011 independent film directed by Sean Branney, based on a Lovecraft short story of the same name.
+8. [_Call of Cthulhu Roleplaying Game_](https://github.com/lewca/Cthulhu-Mythos/blob/master/CallofCthulhuRolePlaying3DC.xml) -  A tabletop roleplaying game first published by Chaosium in 1981, currently on its seventh edition. 
+9. [_Arkham Horror_](https://github.com/lewca/Cthulhu-Mythos/blob/master/ArkhamHorror3DC.xml) - A board game originally published in 1987 by Chaosium, revised and reprinted by Fantasy Flight Games in 2005.
+10. [_Call of Cthulhu: Dark Corners of the Earth_](https://github.com/lewca/Cthulhu-Mythos/blob/master/CallofCthulhuDarkCorners3DC.xml) - A survival horror game developed by Headfirst Productions and published by Bethesda Softworks, released for Xbox in 2005 and PC in 2006. 
+11. [_She Who Walks in Shadows_](https://github.com/lewca/Cthulhu-Mythos/blob/master/SheWalksinShadows3DC.xml) - a 2015 anthology of Lovecraftian short stories by all female authors. 
+12. [_The Thing that Should Not Be_](https://github.com/lewca/Cthulhu-Mythos/blob/master/TheThingThatShouldNotBe3DC.xml) - A song on Metallica's 1986 album, Master of Puppets, that is influenced by and directly references short-stories by Lovecraft.
+13. [_The Ballad Of Black Tom_](https://github.com/lewca/Cthulhu-Mythos/blob/master/BalladofTomBlackDC.xml) - A 2016 novella by Victor LaValle, retelling the 1925 Lovecraft story _The Horror at Red Hook_ from the perspective of a black investigator.
 
 ![Funko POP Cthulhu Action Figure](https://images-na.ssl-images-amazon.com/images/I/51%2BqxdrkatL.jpg)
 

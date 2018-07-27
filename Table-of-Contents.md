@@ -11,7 +11,7 @@
 7. [_Call of Cthulhu Roleplaying Game_](https://github.com/lewca/Cthulhu-Mythos/blob/master/CallofCthulhuRolePlaying3DC.xml) -  A tabletop roleplaying game first published by Chaosium in 1981, currently on its seventh edition. 
 8. [_Arkham Horror_](https://github.com/lewca/Cthulhu-Mythos/blob/master/ArkhamHorror3DC.xml) - A board game originally published in 1987 by Chaosium, revised and reprinted by Fantasy Flight Games in 2005.
 9. [_Call of Cthulhu: Dark Corners of the Earth_](https://github.com/lewca/Cthulhu-Mythos/blob/master/CallofCthulhuDarkCorners3DC.xml) - A survival horror game developed by Headfirst Productions and published by Bethesda Softworks, released for Xbox in 2005 and PC in 2006. 
-10. [_She Walks in Shadow_s](https://github.com/lewca/Cthulhu-Mythos/blob/master/SheWalksinShadows3DC.xml) - a 2015 anthology of Lovecraftian short stories by all female authors. 
+10. [_She Walks in Shadows_](https://github.com/lewca/Cthulhu-Mythos/blob/master/SheWalksinShadows3DC.xml) - a 2015 anthology of Lovecraftian short stories by all female authors. 
 
 ![Funko POP Cthulhu Action Figure](https://images-na.ssl-images-amazon.com/images/I/51%2BqxdrkatL.jpg)
 

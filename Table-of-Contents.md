@@ -16,6 +16,11 @@
 12. [_The Thing that Should Not Be_](https://github.com/lewca/Cthulhu-Mythos/blob/master/TheThingThatShouldNotBe3DC.xml) - A song on Metallica's 1986 album, Master of Puppets, that is influenced by and directly references short-stories by Lovecraft.
 13. [_The Ballad Of Black Tom_](https://github.com/lewca/Cthulhu-Mythos/blob/master/BalladofTomBlackDC.xml) - A 2016 novella by Victor LaValle, retelling the 1925 Lovecraft story _The Horror at Red Hook_ from the perspective of a black investigator.
 
+**Memorabilia** 
+
+14. [_Cthulhu Action Figure_](https://github.com/lewca/Cthulhu-Mythos/blob/master/Doll3DC.xml) - A vinyl recreation of the Cthulhu, one of the mythological figures featured in Lovecraft's work. 
+15. [_Cthulhu’s Coloring Book and Necronomicon of Sunny Day Doings_](https://github.com/lewca/Cthulhu-Mythos/blob/master/Cthulhu'sColoringBook3DC.xml) - A paperback activity book by Phil Velikan, published in 2015 by VIG Publishing. 
+
 ![Funko POP Cthulhu Action Figure](https://images-na.ssl-images-amazon.com/images/I/51%2BqxdrkatL.jpg)
 
 ![Cthulhu's Coloring Book and Necronomicon of Sunny Day Goings On](https://images-na.ssl-images-amazon.com/images/I/61rXVZDvEQL._SX385_BO1,204,203,200_.jpg)

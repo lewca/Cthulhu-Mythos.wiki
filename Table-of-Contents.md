@@ -1,6 +1,8 @@
 1. [_The Call of Cthulhu and Other Weird Stories_](https://github.com/lewca/Cthulhu-Mythos/blob/master/CallofCthulhuandOtherWeirdStories3DC.xml)- “The Call of Cthulhu” is a short story by H.P. Lovecraft, originally published in the magazine Weird Tales in 1928. The collection of his works that we're written metadata for refers to the 1999 Penguin Classics Edition. 
 2. [_The Case of Charles Dexter Ward_](https://github.com/lewca/Cthulhu-Mythos/blob/master/TheCaseofCharlesDexterWard3DC.xml) - An unabridged audiobook version of a short horror novel written by H.P. Lovecraft in 1927 but published in 1941, after his death.
 3. [_H.P. Lovecraft Radio Hour (Volume 1)_](https://github.com/lewca/Cthulhu-Mythos/blob/master/LovecraftRadioHour3DC.xml) - An audio CD by Changing Elevations, including recordings of three H.P. Lovecraft short stories.
+4. [_A Sketch of the Cthulhu_](https://github.com/lewca/Cthulhu-Mythos/blob/master/CthulhuSketch3.1.xml) - A pencil sketch drawn on paper by H.P. Lovecraft on 1934-05-11.
+5. [_The Shunted House_](https://github.com/lewca/Cthulhu-Mythos/blob/master/TheShuntedHouse3.1.xml) - An original illustration by Virgil Finlay, accompanying the publication in ‘Weird Tales’, 1937-10, vol.30, no.4.
 
 ![Funko POP Cthulhu Action Figure](https://images-na.ssl-images-amazon.com/images/I/51%2BqxdrkatL.jpg)
 

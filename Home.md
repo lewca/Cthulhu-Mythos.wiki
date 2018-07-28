@@ -8,6 +8,7 @@ Welcome to the Cthulhu-Mythos wiki! We hope you are sane and comfortable at the 
 4. [Intended Audience](https://github.com/lewca/Cthulhu-Mythos/wiki/Intended-Audience)
 5. [List of Materials](https://github.com/lewca/Cthulhu-Mythos/wiki/List-of-Materials) 
 6. [Schema](https://github.com/lewca/Cthulhu-Mythos/wiki/Schema) 
+7. [Full XML Schema](https://github.com/lewca/Cthulhu-Mythos/blob/master/CthulhuSchema)
 
 ![Cthulhu poised on a rock.](https://upload.wikimedia.org/wikipedia/commons/8/8d/Cthulhu_sketch_by_Lovecraft.jpg)
 

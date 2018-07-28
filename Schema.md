@@ -14,7 +14,7 @@
 <p>We did consider applying DarwinCore to our records to describe the fictional creatures present in the stories' mythology. Incorporating this schema in the future could help users more effectively search the collection on their own terms.</p>
 <p>See below for the full version of the schema:</p>
 
-<?xml version="1.0" encoding="UTF-8"?>
+<p><?xml version="1.0" encoding="UTF-8"?>
 <xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
     targetNamespace="https://github.com/lewca/Cthulhu-Mythos"
     xmlns:cm="https://github.com/lewca/Cthulhu-Mythos"
@@ -55,4 +55,4 @@
         </xs:complexType>
     </xs:element>
 
-</xs:schema>
+</xs:schema></p>

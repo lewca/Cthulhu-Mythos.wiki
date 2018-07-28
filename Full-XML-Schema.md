@@ -1,0 +1,1 @@
+[Link to Our Schema](https://github.com/lewca/Cthulhu-Mythos/blob/master/CthulhuSchema)

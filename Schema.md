@@ -14,7 +14,7 @@
 <p>We did consider applying DarwinCore to our records to describe the fictional creatures present in the stories' mythology. Incorporating this schema in the future could help users more effectively search the collection on their own terms.</p>
 <p>See below for the full version of the schema:</p>
 
-<p><?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
     targetNamespace="https://github.com/lewca/Cthulhu-Mythos"
     xmlns:cm="https://github.com/lewca/Cthulhu-Mythos"
@@ -22,7 +22,7 @@
     xmlns:mods="http://www.loc.gov/mods/v3" elementFormDefault="qualified">
     
     <xs:import namespace="http://purl.org/dc/elements/1.1/" schemaLocation="http://dublincore.org/schemas/xmls/qdc/dc.xsd"/>
-    <xs:import namespace="http://purl.org/dc/terms/" schemaLocation="http://dublincore.org/schemas/xmls/qdc/dcterms.xsd"/>
+    <xs:import namespace="http://purl.org/dc/terms/" schemaLocation="http://dublincore.org/schemas/xmls/qdc/dcterms.xsd" />
     <xs:import namespace="http://www.loc.gov/mods/v3" schemaLocation="http://www.loc.gov/standards/mods/v3/mods-3-7.xsd"/>
     
     <xs:element name="cthulhuMythos">
@@ -55,4 +55,4 @@
         </xs:complexType>
     </xs:element>
 
-</xs:schema></p>
+</xs:schema>
